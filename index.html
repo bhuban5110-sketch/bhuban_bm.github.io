@@ -1,23 +1,172 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Bhuban BM Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bhuban BM | Biotechnology Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: #020617;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav a {
+    color: #e2e8f0;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    color: #94a3b8;
+}
+
+/* SECTIONS */
+section {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+h2 {
+    border-bottom: 2px solid #38bdf8;
+    display: inline-block;
+}
+
+/* CARDS */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #334155;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
+</style>
 </head>
+
 <body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Bhuban BM</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
     <h1>Hello, I'm Bhuban 👋</h1>
-    <p>Biotechnology undergraduate interested in molecular biology, regenerative medicine, and bioinformatics.</p>
+    <p>Biotechnology Undergraduate | Molecular Biology | Regenerative Medicine | Bioinformatics</p>
+</div>
 
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+        I am a biotechnology undergraduate passionate about molecular biology, regenerative medicine, and computational biology. 
+        I integrate wet-lab techniques with data analysis using Python and R to study biological systems.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
     <h2>Skills</h2>
-    <ul>
-        <li>Python, R</li>
-        <li>Bioinformatics</li>
-        <li>Wet Lab Techniques</li>
-    </ul>
+    <div class="card">
+        <ul>
+            <li>Python, R, Bash Scripting</li>
+            <li>Bioinformatics & Data Analysis</li>
+            <li>DNA/RNA Extraction, Gel Electrophoresis</li>
+            <li>Microbiology & Enzyme Assays</li>
+        </ul>
+    </div>
+</section>
 
+<!-- PROJECTS -->
+<section id="projects">
     <h2>Projects</h2>
-    <p>Coming soon...</p>
 
+    <div class="card">
+        <h3>Pollinator Ecology Study</h3>
+        <p>Analyzed plant-pollinator interactions using statistical and ecological methods.</p>
+    </div>
+
+    <div class="card">
+        <h3>LC-MS Data Analysis</h3>
+        <p>Identified phytochemical compounds using LC-MS/MS and bioinformatics tools.</p>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
     <h2>Contact</h2>
-    <p>Email: your-email@example.com</p>
+    <div class="card">
+        <p>Email: your-email@example.com</p>
+        <a class="btn" href="#">GitHub Profile</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Bhuban BM | Built with GitHub Pages</p>
+</footer>
+
 </body>
 </html>
